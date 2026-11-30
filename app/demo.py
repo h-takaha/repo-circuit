@@ -10,7 +10,7 @@ from .model import Branch, Commit, Issue, LocalBranch, LocalState, MergedBranch,
 
 
 def _sha(seed: str) -> str:
-    return hashlib.sha1(seed.encode()).hexdigest()
+    return hashlib.sha1(seed.encode(), usedforsecurity=False).hexdigest()
 
 
 def _commits(repo: str, prefix: str, messages: list[str], start_days: int) -> list[Commit]:
