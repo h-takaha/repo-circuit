@@ -4,3 +4,7 @@ jinja2>=3.1
 httpx>=0.27
 python-multipart>=0.0.9
 python-dotenv>=1.0
+
+# 推移的な依存の脆弱性の下限（2026-11-30、pip-audit の修正版）。直接は使わないが、
+# 下限を書かないと update の pip install -r で古い版が残るので、ここで引き上げる。
+certifi>=2026.10.18
