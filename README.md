@@ -174,3 +174,7 @@ Fine-grained PAT は現在 Checks API に対応しておらず、設定画面で
 7. **AI 起票 skill**: agent-ops で `node deploy.js --diff` → 内容確認 → `node deploy.js --apply --force`
 8. **動作確認**: 配電盤に全ツールが並ぶ / 部品トレイから起票 → GitHub に Issue / Claude に「○○の△△を直したい」→ 同じトレイに出る /
    付箋から分岐 → 作業台でコミット・push → スイッチを付ける → 検査ランプ緑で閉じる → 付箋が自動で完了、本番の旗が追いつく
+
+## ライセンス
+
+個人の学習・趣味など業務以外の目的に限り、無料で使えます（ezonova Personal Use License 1.0、[LICENSE](LICENSE)）。業務での利用、再配布、改変版の公開、他の製品・サービスへの組み込み、販売には事前の許可が必要です。お問い合わせは ezonova.lab@gmail.com へ。
